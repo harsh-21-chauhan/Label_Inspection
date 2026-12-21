@@ -2,7 +2,10 @@
 __pycache__/
 *.py[cod]
 *$py.class
+
+# macOS Finder metadata (any directory)
 .DS_Store
+**/.DS_Store
 
 # Environments
 .env
